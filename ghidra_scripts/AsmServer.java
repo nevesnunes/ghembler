@@ -47,7 +47,7 @@ import ghidra.app.plugin.assembler.sleigh.sem.AssemblyPatternBlock;
 import ghidra.app.plugin.assembler.sleigh.sem.AssemblyResolution;
 import ghidra.app.plugin.assembler.sleigh.sem.AssemblyResolutionResults;
 import ghidra.app.plugin.assembler.sleigh.sem.AssemblyResolvedPatterns;
-import ghidra.app.plugin.core.assembler.AssemblyDualTextField.AssemblyCompletion;
+import ghidra.app.plugin.core.assembler.completion.AssemblyCompletion;
 import ghidra.app.script.GhidraScript;
 import ghidra.program.disassemble.Disassembler;
 import ghidra.program.disassemble.DisassemblerMessageListener;
