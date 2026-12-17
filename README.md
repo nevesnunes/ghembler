@@ -82,7 +82,11 @@ npm run server
 
 ```sh
 # Expecting two encodings returned when assembling the given instruction
-curl -X POST -H "Content-Type: text/plain" --data "jp NZ/NE,XWA+1" http://localhost:18000/assemble | jq .
+curl "http://localhost:18000/assemble/" \
+  -X POST \
+  -H "Content-Type: application/json" \
+  --data-raw '[{"address":0,"data":"jp NZ/NE,XWA+1"}]' \
+  | jq .
 # [
 #   {
 #     "type": "bytes",
